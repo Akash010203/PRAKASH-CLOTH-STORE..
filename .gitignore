@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+atlas-credentials.env
+*.db
+node_modules/
+.next/
+.vercel/
+__pycache__/
+.venv/
+*.tsbuildinfo
+backend/uploads/
+frontend/public/uploads/

@@ -1,0 +1,9 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+public/uploads
+tsconfig.tsbuildinfo
+*.db
+__pycache__
